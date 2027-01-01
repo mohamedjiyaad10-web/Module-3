@@ -14,6 +14,7 @@ To write a Python program that filters out and returns all elements from a list 
 5. Print the final filtered list.
 
 ## 🧾 Program
+```python
 import re
 
 l1 = []
@@ -24,6 +25,7 @@ for i in items:
         l1.append(i)
 
 print("Filtered list:", l1)
+```
 ## Output
 <img width="560" height="160" alt="image" src="https://github.com/user-attachments/assets/20f25634-eb2b-4792-addf-eebc3d465b5a" />
 
