@@ -30,6 +30,7 @@ print("Modified string:", result)
 ```
 
 ## Output
+<img width="560" height="212" alt="image" src="https://github.com/user-attachments/assets/ffdad0b0-0767-484d-b2df-0d37e646732e" />
 
 ## Result
 Thus, the Python program to accept a string and remove the character at the specified index was executed successfully and the output was verified.
