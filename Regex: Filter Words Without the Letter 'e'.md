@@ -23,7 +23,7 @@ for i in items:
     if not re.search(r"e", i):
         l1.append(i)
 
-print(l1)
+print("Filtered list:", l1)
 ## Output
 <img width="560" height="160" alt="image" src="https://github.com/user-attachments/assets/20f25634-eb2b-4792-addf-eebc3d465b5a" />
 
